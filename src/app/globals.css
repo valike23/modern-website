@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Jeko';
+  src: url('/fonts/Jeko-Bold.ttf');
+  font-display: swap;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Jeko';
+  src: url('/fonts/Jeko-SemiBold.ttf');
+  font-display: swap;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Jeko';
+  src: url('/fonts/Jeko-Medium.ttf');
+  font-display: swap;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Jeko';
+  src: url('/fonts/Jeko-Light.ttf');
+  font-display: swap;
+  font-weight: 300;
+}
+
+body {
+    font-family: 'Jeko', sans-serif;
+    font-weight: 700;
+}
+
+.legal-content h2 {
+    color: #FF6C24;
+    /* margin-bottom: 10px;
+    margin-top: 6px;
+    display: block; */
+}
+
+/* KYC Policy Content Styling */
+.kyc-policy-content {
+    color: #1C1C1C;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.kyc-policy-content div {
+    color: inherit;
+}
+
+/* Style section headings */
+.kyc-policy-content .section-heading {
+    font-weight: 700;
+    font-size: 1.5em;
+    margin-top: 2em;
+    margin-bottom: 1em;
+    color: #1C1C1C;
+    display: block;
+    line-height: 1.4;
+}
+
+/* Style the main title (first strong element) */
+.kyc-policy-content strong:first-of-type {
+    font-size: 1.75em;
+    margin-top: 0;
+    margin-bottom: 1.5em;
+}
+
+/* Better spacing for paragraphs */
+.kyc-policy-content br {
+    line-height: 1.6;
+}
+
+/* Proper spacing between sections */
+.kyc-policy-content br + br {
+    margin: 1em 0;
+    display: block;
+}

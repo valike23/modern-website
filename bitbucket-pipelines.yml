@@ -1,0 +1,21 @@
+image: node:18
+pipelines:
+  default:
+    - step:
+        name: Install Dependencies
+        caches:
+          - node
+        script:
+          - npm install
+  branches:
+    main:
+      - step:
+          name: Run Tests & Deploy
+          caches:
+            - node
+          script:
+            - npm install
+            - npm test
+            - npm run build
+            - echo “Deploying...”
+            # Add deployment commands here
